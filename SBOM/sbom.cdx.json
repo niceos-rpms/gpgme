@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnupg.org/related_software/gpgme/index.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "gpgme",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gpgme"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.24.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "27a4a675c4e60f29533bede546eb895edf5f96d959cde7358db6a389f2b6067d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cc7413cd66903e7d054e1e4ad5af0f2c2a8be88144aa1849590614b23c3e4a30"
+        }
+      ],
+      "purl": "pkg:rpm/gpgme@1.24.2-1",
+      "type": "library",
+      "version": "1.24.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e11b1a0e361777e9e55f48a03d89096e2abf08c63d84b7017cfe1dce06639581"
+        }
+      ],
+      "name": "gpgme-1.24.2.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-1.24.2.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gpgme-1.24.2.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnupg.org/related_software/gpgme/index.html"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "gpgme",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gpgme"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.24.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "27a4a675c4e60f29533bede546eb895edf5f96d959cde7358db6a389f2b6067d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cc7413cd66903e7d054e1e4ad5af0f2c2a8be88144aa1849590614b23c3e4a30"
+        }
+      ],
+      "purl": "pkg:rpm/gpgme@1.24.2-1",
+      "type": "library",
+      "version": "1.24.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

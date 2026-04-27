@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gpgme-1.24.2.tar.bz2",
+      "gost12": "29f37c3382eb77cb9243afbd996fdb0568077f56f966066a59f4418c50aed85c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gpgme-1.24.2.tar.bz2",
+      "remote_url": "https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-1.24.2.tar.bz2",
+      "sha256": "e11b1a0e361777e9e55f48a03d89096e2abf08c63d84b7017cfe1dce06639581",
+      "size": 1891804,
+      "token": "https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-1.24.2.tar.bz2",
+      "wanted": "gpgme-1.24.2.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gpgme",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.24.2-1",
+    "name": "gpgme",
+    "release": "1",
+    "version": "1.24.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gpgme.spec",
+    "gost12": "c7e3b9d8d31199af2687c7bf87089a408ff757a8a57617ef0438f74fb1407566",
+    "preprocessed_sha256": "18582c888a29cb27e0e6d912ecdf87fbf3ae73ce40437c2272edd9bb284b7043",
+    "sha256": "27a4a675c4e60f29533bede546eb895edf5f96d959cde7358db6a389f2b6067d"
+  }
+}

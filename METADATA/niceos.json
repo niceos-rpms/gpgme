@@ -1,0 +1,121 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gpgme:gpgme:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gnupg",
+      "libassuan-devel >= 2.2.0",
+      "libgpg-error-devel >= 1.32",
+      "python3-devel",
+      "python3-setuptools"
+    ],
+    "Obsoletes": [
+      "gpgme-pp < 1.8.0-7",
+      "gpgme-pp-devel < 1.8.0-7",
+      "platform-python-gpg < 1.24.2-1"
+    ],
+    "Provides": [
+      "gpgme-pp = 1.24.2-1",
+      "gpgme-pp(x86-64) = 1.24.2-1",
+      "gpgme-pp-devel = 1.24.2-1",
+      "gpgme-pp-devel(x86-64) = 1.24.2-1"
+    ],
+    "Requires": [
+      "glib-devel",
+      "gnupg",
+      "gpgme = 1.24.2-1",
+      "gpgme(x86-64) = 1.24.2-1",
+      "gpgme-devel(x86-64)",
+      "gpgmepp(x86-64) = 1.24.2-1",
+      "libassuan",
+      "libassuan-devel",
+      "libgpg-error >= 1.32",
+      "libgpg-error-devel >= 1.32"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gpgme@1.24.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "cc7413cd66903e7d054e1e4ad5af0f2c2a8be88144aa1849590614b23c3e4a30",
+  "metadata_format": 2,
+  "package_dir": "gpgme",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gpgme.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gpgme-1.24.2.tar.bz2",
+        "gost12": "29f37c3382eb77cb9243afbd996fdb0568077f56f966066a59f4418c50aed85c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gpgme-1.24.2.tar.bz2",
+        "remote_url": "https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-1.24.2.tar.bz2",
+        "sha256": "e11b1a0e361777e9e55f48a03d89096e2abf08c63d84b7017cfe1dce06639581",
+        "size": 1891804,
+        "token": "https://www.gnupg.org/ftp/gcrypt/gpgme/gpgme-1.24.2.tar.bz2",
+        "wanted": "gpgme-1.24.2.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.24.2-1",
+    "gost12": "c7e3b9d8d31199af2687c7bf87089a408ff757a8a57617ef0438f74fb1407566",
+    "license": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+    "name_tag": "gpgme",
+    "preprocessed_sha256": "18582c888a29cb27e0e6d912ecdf87fbf3ae73ce40437c2272edd9bb284b7043",
+    "release": "1",
+    "sha256": "27a4a675c4e60f29533bede546eb895edf5f96d959cde7358db6a389f2b6067d",
+    "summary": "GPGME library for working with OpenPGP and S/MIME",
+    "url": "https://www.gnupg.org/related_software/gpgme/index.html",
+    "version": "1.24.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.gnupg.org"
+    ]
+  }
+}
